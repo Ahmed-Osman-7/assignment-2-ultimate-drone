@@ -1,0 +1,677 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* margin: 200px; */
+}
+.container {
+  /* overflow-x: hidden; */
+  font-family: Exo, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #333;
+}
+.clear-fix {
+  clear: both;
+}
+button:hover {
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.navbar {
+  background: #f5f3ff;
+  padding-bottom: 20px;
+  border: #ddd6ff solid 1px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 9999999;
+}
+.navbar img {
+  background: #8e51ff;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  margin: 20px 10px 1px 150px;
+  border-radius: 10px;
+  padding: 7px;
+  float: left;
+}
+.navbar a {
+  color: #1e2939;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+
+.navbar a:hover {
+  color: #7f22fe;
+  border-bottom: #7f22fe solid 2px;
+}
+.navbar .navbar-text {
+  float: right;
+  padding-right: 200px;
+}
+.navbar h1 {
+  padding-right: 150px;
+  float: left;
+  padding-top: 20px;
+  font-size: 24px;
+}
+.navbar h2 {
+  padding-top: 20px;
+  margin-left: 30px;
+  float: left;
+  font-size: 16px;
+  font-weight: 100;
+}
+.navbar .home a {
+  color: #7f22fe;
+  border-bottom: #7f22fe solid 3px;
+}
+
+.hero-section {
+  min-height: 100vh;
+  background: #ffffff;
+  padding-top: 200px;
+}
+.hero-section .hero-img {
+  display: inline-block;
+  width: 40%;
+  vertical-align: top;
+  border: #e0e3e7 solid 2px;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  margin-left: 200px;
+  margin-bottom: 50px;
+  position: relative;
+}
+.hero-section .hero-img img {
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  border-radius: 10px;
+}
+.hero-section .hero-img p {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: #8e51ff;
+  color: white;
+  padding: 5px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.hero-section .hero-text {
+  display: inline-block;
+  width: 40%;
+  vertical-align: top;
+  margin-left: 50px;
+}
+.hero-section .hero-text .card1 p {
+  display: inline-block;
+  background: #a684ff;
+  border-radius: 10px;
+  margin-left: 20px;
+  color: white;
+  padding: 10px;
+}
+.hero-section .hero-text .card2 h1 {
+  padding-top: 20px;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.hero-section .hero-text .card2 span {
+  color: #8e51ff;
+}
+.hero-section .hero-text .card2 p {
+  font-size: 20px;
+}
+.hero-section .hero-text .card2 .money {
+  padding-top: 50px;
+  padding-left: 10px;
+  display: inline-block;
+  font-size: 36px;
+  font-weight: bold;
+}
+.hero-section .hero-text .card2 #moneyoffer {
+  text-decoration: line-through;
+  font-size: 16px;
+  font-weight: 100;
+}
+
+.hero-section .hero-text .card2 #save {
+  background: #ffe2e2;
+  color: #e7000b;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 10px;
+  margin-left: 10px;
+}
+
+.hero-section .hero-text .card2 .over {
+  padding-top: 30px;
+}
+.hero-section .hero-text .card2 button {
+  padding: 10px;
+  width: 90%;
+  margin-top: 30px;
+  border-radius: 30px;
+}
+
+.hero-section .hero-text .card2 .button1 {
+  background: #8e51ff;
+  color: white;
+  border: none;
+}
+.hero-section .hero-text .card2 .button2 {
+  background: #ffffff;
+  border: #d1d5dc solid;
+}
+.hero-section .hero-text .card2 button:hover {
+  transform: scale(1.03);
+  opacity: 1;
+}
+.hero-section .hero-text .card2 button img {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.hero-section .hero-text .card2 button p {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.key-features {
+  background: #f7f5ff;
+}
+.key-features .features-header {
+  text-align: center;
+}
+.key-features .features-header h2 {
+  padding-top: 50px;
+  padding-bottom: 10px;
+  font-size: 36px;
+  font-weight: bold;
+}
+.key-features .features-header h2 span {
+  color: #8e51ff;
+}
+.key-features .features-body {
+  width: 85%;
+  margin: auto;
+}
+.key-features .features-body .card {
+  padding: 50px;
+  box-shadow: 0 10px 30px rgba(50, 35, 80, 0.05);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.key-features .features-body .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px rgba(50, 35, 80, 0.12);
+}
+
+.key-features .features-body .card {
+  background: #ffffff;
+  float: left;
+  border: none;
+  border-radius: 20px;
+  width: calc(33.33% - 40px);
+  margin: 20px;
+}
+.key-features .features-body .card img {
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.key-features .features-body .card .one {
+  background: #ede9fe;
+}
+.key-features .features-body .card .two {
+  background: #cefafe;
+}
+.key-features .features-body .card .three {
+  background: #d0fae5;
+}
+.key-features .features-body .card .four {
+  background: #ffedd4;
+}
+.key-features .features-body .card .five {
+  background: #dff2fe;
+}
+.key-features .features-body .card .six {
+  background: #ffe4e6;
+}
+.key-features .features-body .clear-fix {
+  clear: both;
+}
+.key-features .features-body .card .descrption {
+  border-bottom: #eee9f5 solid 1px;
+  padding-bottom: 30px;
+}
+.key-features .features-body .card .color {
+  color: #6b4ea0;
+}
+.key-features .features-footer {
+  background: #7f22fe;
+  padding: 20px;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+.key-features .features-footer p {
+  color: #ddd6ff;
+  padding: 5px;
+  font-weight: bold;
+}
+.key-features .features-footer h3 {
+  color: white;
+  padding: 5px;
+  font-size: 30px;
+  font-weight: bold;
+}
+.key-features .features-footer button {
+  background: #f5f3ff;
+  color: #7008e7;
+  position: absolute;
+  padding: 20px;
+  padding-right: 70px;
+  border: none;
+  border-radius: 25px;
+  top: 50%;
+  right: 5%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+}
+.key-features .features-footer button .explore {
+   width: 10px;
+   height: 10px;
+   border: #7008e7 dashed 1px;
+   border-radius: 50%;
+   margin-left: 60px;
+   padding: 3px;
+}
+
+
+.reviews-section {
+  background: #ffffff;
+  /* margin: auto; */
+  text-align: center;
+  padding: 50px;
+  position: relative;
+}
+.reviews-section h2 {
+  font-size: 36px;
+  font-weight: bold;
+}
+.reviews-section h2 span {
+  color: #7f22fe;
+}
+.reviews-section .rating {
+  float: left;
+  width: 30%;
+  position: sticky;
+  top: 80px;
+  text-align: center;
+  border: #e5e7eb solid 1px;
+  border-radius: 15px;
+  margin-right: 30px;
+  padding: 10px;
+}
+.reviews-section .rating h3 {
+  font-size: 60px;
+  font-weight: bold;
+}
+.reviews-section .rating .stars {
+  color: #fdc700;
+  font-weight: 900;
+}
+.reviews-section .rating .rating-row {
+  text-align: center;
+  width: 90%;
+  margin: 40px auto;
+  padding: 10px;
+}
+.reviews-section .rating .rating-row .row-star {
+  float: left;
+}
+
+.reviews-section .rating .rating-row .bar {
+  background: #e5e7eb;
+  height: 12px;
+  float: left;
+  width: 70%;
+  margin: 5px;
+  border-radius: 20px;
+}
+.reviews-section .rating .rating-row .bar-color {
+  background: #fdc700;
+  height: 12px;
+  border-radius: 20px;
+}
+.reviews-section .rating .rating-row .pct {
+  float: left;
+}
+.reviews-section .rating hr {
+  background: #eee9f5;
+  width: 90%;
+  margin: auto;
+}
+.reviews-section .rating .footter .one {
+  float: left;
+  margin-left: 50px;
+}
+.reviews-section .rating .footter .two {
+  float: left;
+  margin-left: 50px;
+}
+.reviews-section .rating .footter .percentage {
+  font-size: 24px;
+  font-weight: bold;
+}
+.reviews-section .reviews-text {
+  float: left;
+  width: 50%;
+}
+.reviews-section .reviews-text .card {
+  border: #e5e7eb solid 3px;
+  border-radius: 15px;
+  margin-top: 30px;
+  text-align: left;
+  padding: 20px;
+}
+.reviews-section .reviews-text .card .card1 img {
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+  border: #a684ff solid 2px;
+  border-radius: 50%;
+  float: left;
+  margin: 20px;
+}
+.reviews-section .reviews-text .card .card1 p {
+  float: left;
+  text-align: left;
+  padding-top: 10px;
+}
+.reviews-section .reviews-text .card .card1 .stars {
+  color: #fdc700;
+}
+.reviews-section .reviews-text .card #name {
+  font-weight: bold;
+}
+.reviews-section .reviews-text .card .card1 {
+  position: relative;
+}
+.reviews-section .reviews-text .card .verified-purchase {
+  background: #ede9fe;
+  color: #5d0ec0;
+  position: absolute;
+  top: 5px;
+  right: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 15px;
+}
+.reviews-section .reviews-text .card .time {
+  position: absolute;
+  top: 35px;
+  right: 30px;
+  font-size: 12px;
+}
+.reviews-section .reviews-text button {
+  padding: 10px 30px;
+  margin: 20px;
+  background-color: #7f22fe;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 400;
+}
+.reviews-section .reviews-text button:hover {
+  color: #7f22fe;
+  background: white;
+  border: #7f22fe solid 2px;
+}
+
+.related-products-section {
+  background: #f7f5ff;
+  text-align: center;
+  padding: 30px;
+}
+.related-products-section .section1 h2 {
+  padding: 20px;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.related-products-section .section1 span {
+  color: #7f22fe;
+}
+.related-products-section .section1 p {
+  padding: 15px;
+  font-size: 20px;
+  font-weight: 400;
+}
+.related-products-section .section2 {
+  width: 90%;
+  margin: auto;
+}
+.related-products-section .section2 .card {
+  background: white;
+  display: inline-block;
+  padding: 10px;
+  margin: 10px;
+  border: #e5e7eb solid 3px;
+  border-radius: 15px;
+  width: 21%;
+  position: relative;
+}
+.related-products-section .section2 .card img {
+  width: 90%;
+  object-fit: cover;
+  margin: auto;
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+.related-products-section .section2 .card:hover img {
+  transform: scale(1.05);
+}
+.related-products-section .section2 .card h3,
+.related-products-section .section2 .card p {
+  text-align: left;
+}
+.related-products-section .section2 .card .row p {
+  font-size: 24px;
+  font-weight: bold;
+}
+.related-products-section .section2 .card button {
+  background: #8e51ff;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  display: inline-block;
+  padding: 10px;
+  opacity: 1;
+}
+
+.related-products-section .section2 .row p {
+  width: 40%;
+  display: inline-block;
+}
+.related-products-section .section2 .card .accessory {
+  color: white;
+  background: #00bba7;
+  border-radius: 15px;
+  position: absolute;
+  top: 20px;
+  left: 39px;
+  padding: 4px;
+  font-size: 14px;
+}
+.related-products-section .section2 .card .Essential {
+  color: white;
+  background: #00c950;
+  border-radius: 15px;
+  position: absolute;
+  top: 20px;
+  left: 39px;
+  padding: 4px;
+  font-size: 14px;
+}
+.related-products-section .section2 .card .Power {
+  color: white;
+  background: #00b8db;
+  border-radius: 15px;
+  position: absolute;
+  top: 20px;
+  left: 39px;
+  padding: 4px;
+  font-size: 14px;
+}
+.related-products-section .section2 .card .Safety {
+  color: white;
+  background: #ff6900;
+  border-radius: 15px;
+  position: absolute;
+  top: 20px;
+  left: 39px;
+  padding: 4px;
+  font-size: 14px;
+}
+.related-products-section .section3 button {
+  color: #8e51ff;
+  background-color: white;
+  border: #8e51ff solid 3px;
+  border-radius: 25px;
+  padding: 18px 35px;
+  margin: 40px auto;
+  font-weight: 600;
+  font-size: 16px;
+}
+.related-products-section .section3 button:hover {
+  background: #8e51ff;
+  color: white;
+}
+
+.footer {
+  background: #101828;
+}
+.footer .footer-container {
+  width: 90%;
+  margin: auto;
+  color: white;
+  border-bottom: #1e2939 solid 0.5px;
+}
+.footer .footer-container .card1 .header img {
+  width: 40px;
+  background: #7f22fe;
+  border: none;
+  border-radius: 7px;
+  padding: 8px;
+  float: left;
+  margin: 20px 4px;
+}
+.footer .footer-container .card1 .footter img {
+  width: 35px;
+  background: #1e2939;
+  padding: 5px;
+  margin: 15px 10px;
+  border-radius: 7px;
+}
+.footer .footer-container .card1 .footter .instagram:hover {
+  background: #e4405f;
+}
+.footer .footer-container .card1 .footter .twitter:hover {
+  background: #1da1f2;
+}
+.footer .footer-container .card1 .footter .youtube:hover {
+  background: #ec0000;
+}
+.footer .footer-container .card1 .footter .facebook:hover {
+  background: #1877f1;
+}
+.footer .footer-container .card3 .images img {
+  width: 70px;
+  height: 44px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 10px;
+  margin: 1px 7px 7px 15px;
+}
+.footer .footer-container .card1 {
+  float: left;
+  width: 25%;
+  padding: 20px;
+  margin: 20px;
+}
+.footer .footer-container .card2 {
+  float: left;
+  width: 20%;
+  padding: 10px;
+  margin: 30px 20px;
+}
+.footer .footer-container .card1 .header h1 {
+  float: left;
+  padding: 10px;
+  margin: 10px 1px;
+}
+.footer .footer-container .card1 .body p {
+  line-height: 1.5;
+  margin: 20px 5px;
+  width: 90%;
+}
+.footer .footer-container .card2 h3 {
+  padding: 10px;
+  margin: 20px 0;
+}
+.footer .footer-container .card2 p {
+  padding-left: 10px;
+  color: #99a1af;
+  margin: 10px;
+}
+.footer .footer-container .card2 p:hover {
+  color: white;
+}
+.footer .footer-container .card3 .text {
+  float: left;
+  width: 50%;
+  margin-top: 35px;
+}
+.footer .footer-container .card3 .images {
+  float: left;
+  width: 30%;
+  margin-top: 30px;
+  float: right;
+}
+
+<div class="bar" > <div class="fill" style="width: 78%" > </div > </div > .bar {
+  background: #e5e7eb;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.fill {
+  background: #f0b100;
+  height: 12px;
+  border-radius: 6px;
+}
